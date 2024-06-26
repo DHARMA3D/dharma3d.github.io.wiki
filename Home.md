@@ -7,6 +7,6 @@ The Dharma website was based on Joomla3!, which is now not supported for updates
 ## Website solution
 Rom Weick at the CRC converted the website to html and I have deployed it to the Dharma3d GitHub organization via this repository.
 
-This website can be extracted locally via the `git clone` command for editing and pushed back to the repository when complete.
+This website can be extracted locally via the `git clone` command for editing and pushed back to the repository when complete. Editing of the html can be accomplished by using [Microsoft VSCode](https://code.visualstudio.com/docs/languages/html).
 
 ## Potree viewer solution
